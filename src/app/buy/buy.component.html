@@ -1,0 +1,6 @@
+<h2>Buy Product</h2>
+<form (ngSubmit)="buy()">
+  <label>Product ID: <input type="number" [(ngModel)]="productId" name="productId"></label><br>
+  <label>Quantity: <input type="number" [(ngModel)]="quantity" name="quantity"></label><br>
+  <button type="submit">Buy</button>
+</form>

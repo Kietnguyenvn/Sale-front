@@ -1,0 +1,6 @@
+<h2>New Product</h2>
+<form (ngSubmit)="save()">
+  <label>Name: <input [(ngModel)]="product.name" name="name"></label><br>
+  <label>Price: <input type="number" [(ngModel)]="product.price" name="price"></label><br>
+  <button type="submit">Save</button>
+</form>
