@@ -14,10 +14,3 @@ const routes: Routes = [
   { path: 'buy', component: BuyComponent, canActivate: [AuthGuard] },
   { path: '', redirectTo: 'products', pathMatch: 'full' }
 ];
-
-@NgModule({
-  imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
-})
-export class AppRoutingModule {}
-export class AppRoutingModule {}
