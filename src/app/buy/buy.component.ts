@@ -15,3 +15,4 @@ export class BuyComponent {
     this.buyService.buy(this.productId, this.quantity).subscribe();
   }
 }
+this.buyService.buy(this.productId, this.quantity).subscribe();
