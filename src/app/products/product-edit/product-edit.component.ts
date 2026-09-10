@@ -14,3 +14,12 @@ export class ProductEditComponent {
     this.productService.addProduct(this.product).subscribe();
   }
 }
+export class ProductEditComponent {
+  product: Product = { id:0, name:'', price:0 };
+
+  constructor(private productService: ProductService) {}
+
+  save() {
+    this.productService.addProduct(this.product).subscribe();
+  }
+}
